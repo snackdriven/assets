@@ -7,9 +7,8 @@ Personal and workspace static assets, Notion icons, and emoji reaction sticker p
 - `icons/`: Workspace and Notion page icons.
   - `dashboard-jellyfish-v1.png`: Transparent dashboard icon for Notion workspace roots.
 - `reactions/`: Custom jellyfish emoji reaction sticker packs.
-  - Standard sizes: full resolution, 128px (Slack standard), 64px, 32px.
-  - Preview strips for dark and light backgrounds.
-  - Pack archive: `jelly_react_pack.zip`.
+  - `jelly-homie/`: Complete 24-emoji reaction set, optimized for small chat and reaction scale (128px, 64px, 48px, 32px, 24px, 16px transparent PNGs). Includes `jelly_homie_emoji_pack.zip`.
+  - Classic reaction pack: 6 standard expressions (`jelly_react_pack.zip`).
 
 ## Direct CDN Usage
 
@@ -17,5 +16,7 @@ All assets are accessible via GitHub raw URLs:
 
 ```text
 https://raw.githubusercontent.com/snackdriven/assets/main/icons/dashboard-jellyfish-v1.png
-https://raw.githubusercontent.com/snackdriven/assets/main/reactions/jelly_love_128.png
+https://raw.githubusercontent.com/snackdriven/assets/main/reactions/jelly-homie/happy_128.png
+https://raw.githubusercontent.com/snackdriven/assets/main/reactions/jelly-homie/love_128.png
 ```
+
